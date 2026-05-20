@@ -1,59 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alliance HD-73 Rotor and Controller</title>
-    
     <!-- Embedded CSS starts here -->
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 20px;
-            background-color: #f4f4f4;
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+        background-color: #f4f4f4;
         }
-        .container {
-            max-width: 1200px;
-            margin: auto;
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      .container {
+        max-width: 1500px;
+        margin: auto;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
-        h1 {
-            color: #333;
+      h1 {
+        color: #333;
         }
-        p {
-            color: #666;
+      p {
+        color: #666;
         }
-        table, th, td {
-          border: 1px solid black;
-          border-collapse: collapse; /* Removes gaps between cell borders */
+      table, th, td {
+        border: 1px solid black;
+        border-collapse: collapse; /* Removes gaps between cell borders */
         }
-        th, td {
-          padding: 15px; /* Adds 15px space inside every cell */
-          text-align: left;
+      th, td {
+        padding: 15px; /* Adds 15px space inside every cell */
+        text-align: left;
         }
     </style>
-</head>
-<body>
-
+  </head>
+  <body>
     <div class="container">
-        <h1>Alliance HD-73 Rotor and Controller</h1>
-        <p>An in-depth look at the rotor and controller. (A work in progress)</p>
+      <h1>Alliance HD-73 Rotor and Controller</h1>
+      <p>An in-depth look at the rotor and controller. (A work in progress)</p>
     </div>
-
     <div class="container">
-        <h2>Identifying your controller</h2>
-        <p>The rotor was pretty much the same for both models. The difference was primarily with the controller.</p>
-
-      <table border="1">
+      <h1>A very, very brief history... </h1>
+      <p>The Alliance Manufacturing Company HD-73 (or HD-73-1) is a vintage heavy-duty antenna rotator designed for amateur radio (ham), television, and VHF/UHF beam antennas. While Alliance produced "Tenna-Rotor" systems as early as the 1950s, the HD-73 series (introduced as early as September 1978, based on advertisements) became a popular, rugged choice for larger antenna arrays in later decades. Alliance stopped production of the HD-73 around 1994. All rights, technical data, and remaining parts for the HD-73 were acquired by <b>Norm's Rotor Service</b>, which serves as the primary source for repairing these units today. Be sure to check their website: <a href="https://normsrotorservice.com/" target="_blank">https://normsrotorservice.com/</a></p>
+    </div>
+    <div class="container">
+      <h2>Identifying your controller</h2>
+      <p>The rotor was pretty much the same for both models. The difference was primarily with the controller.</p>
+      <table>
         <thead>
           <tr>
             <th>Rotor</th>
-            <th>Controller</th>
+            <th>Controller (FRONT)</th>
+            <th>Controller (REAR)</th>
             <th style="width: 80px;">Model #</th>
             <th style="width: 500px;">Notes</th>
           </tr>
@@ -63,19 +64,95 @@
             <!-- This cell spans 2 rows vertically -->
             <td rowspan="2"><img src="./Alliance_HD-73_Rotor.png" style="width: 300px; height: 300px; object-fit: cover;" alt="An image of the the HD-73 rotor"></td>
             <td><img src="Alliance_HD-73_Controller.png" style="width: 310px; height: 150px; object-fit: cover;" alt="An image of the the HD-73 controller"></td>
+            <td><img src="Alliance_HD-73_Controller_Rear.png" style="width: 310px; height: 150px; object-fit: cover;" alt="An image of the the HD-73 controller"></td>
             <td><b>HD-73</b></td>
-            <td>front: chrome slide power switch.  Rear: flat terminal strip, no seperators</td>
+            <td>FRONT: Chrome slide power switch.<br>REAR: Flat terminal strip, no seperators<br>
+              <img src="pdf.png" style="width: 32px; height: 48px; object-fit: cover;" alt="PDF icon">
+              <a href="Alliance_HD-73_Owners_Manual.pdf" target="_blank">HD-73 Manual (PDF)</a>
+            </td>
           </tr>
           <tr>
             <td><img src="Alliance_HD-73-1_Controller.png" style="width: 310px; height: 150px; object-fit: cover;" alt="An image of the the HD-73-1 controller"></td>
+            <td><img src="Alliance_HD-73-1_Controller_Rear.png" style="width: 310px; height: 150px; object-fit: cover;" alt="An image of the the HD-73-1 controller"></td>
             <td><b>HD-73-1</b></td>
-            <td>front: black toggle power switch.  Rear: terminal strip with barriers/seperators</td>
+            <td>FRONT: Black toggle power switch.<br>REAR: Terminal strip with barriers/seperators<br>
+              <img src="pdf.png" style="width: 32px; height: 48px; object-fit: cover;" alt="PDF icon">
+              <a href="Alliance_HD-73-1_Owners_Manual.pdf" target="_blank">HD-73-1 Manual (PDF)</a>
+            </td>
           </tr>
         </tbody>
       </table>
     </div>
+        <div class="container">
+
+    <div style="display: flex; align-items: flex-start; gap: 20px; font-family: sans-serif; padding: 20px;">
+    
+    <!-- Left Side: Explanation Text -->
+    <div style="flex: 1; width: 50%;">
+        <h1 style="margin-top: 0;">Wiring</h1>
+        <p style="color: #555; line-height: 1.5;">
+            There is no strictly standardized color code, as wire colors often vary by manufacturer; however, the most reliable method is matching pin-for-pin (1-to-1, 2-to-2) on both ends. Colors can fade over time and it is prudent to label each conductor with the terminal number. Labels can fade as well. Use UV resistant labeling or clear UV resistant sleeves.<br><br>
+            
+            The use of terminal forks and dielectric protectant is also recommended.
+            A wire color scheme recommended by Norm's Rotor Service for Alliance HD-73 controllers is shown on the right.        </p>
+    </div>
+
+    <!-- Right Side: Table -->
+    <div style="flex: 2; overflow-x: auto;">
+        <table style="border-collapse: collapse; width: 80%; text-align: left; border: 1px solid #ddd;">
+              <tr>
+                <th>Terminal</th>
+                <th>Color</th>
+                <th>Gauge</th>
+                <th>Purpose</th>
+              </tr>
+              <tr>
+                <th>1</th>
+                <th>BLACK</th>
+                <th>#18</th>
+                <th>Rotate Right</th>
+              </tr>
+              <tr>
+                <th>2</th>
+                <th>GREEN</th>
+                <th>#22</th>
+                <th>Position Wiper</th>
+              </tr>
+              <tr>
+                <th>3</th>
+                <th>BLUE, ORANGE and YELLOW</th>
+                <th>#22 x 3</th>
+                <th>Rotate Common</th>
+              </tr>
+              <tr>
+                <th>4</th>
+                <th>BROWN</th>
+                <th>#22</th>
+                <th>Position Potentiometer</th>
+              </tr>
+              <tr>
+                <th>5</th>
+                <th>RED</th>
+                <th>#22</th>
+                <th>Position Potentiometer</th>                
+              </tr>
+              <tr>
+                <th>6</th>
+                <th>WHITE</th>
+                <th>#18</th>
+                <th>Rotate Left</th>                
+              </tr>
+            </table>
+    </div>
+</div>
+</div>
+        <div class="container">
+      <h1>Schematic (Cleaned - WIP)</h1>
+              <img src="cleaned_schematic.png" style="width: 1208px; height: 615px; object-fit: cover;" alt="HD-73 Controller Schematic">
+    </div>
+
     <div class="container">
       <p>Copyright 2026, K4TFJ Projects</p>
     </div>
-</body>
+  </body>
 </html>
